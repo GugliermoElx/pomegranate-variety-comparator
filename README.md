@@ -1,5 +1,7 @@
 # Pomegranate Variety Comparator
 
+**Live demo:** https://gugliermoelx.github.io/pomegranate-variety-comparator/
+
 Interactive, single-file web app comparing **73 pomegranate varieties from around the world** — only varieties documented in verifiable sources, each card linking its source.
 
 - Harvest timeline (July–December, northern hemisphere)
